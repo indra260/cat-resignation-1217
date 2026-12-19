@@ -1,29 +1,38 @@
 """The Cat's One-Line Resignation Letter.
 
-Writes one formal resignation line, at most 25 words, to
-/output/entry.txt: six years of professional ignoring, affection
-on demand, and dinner eleven minutes late. Deterministic,
-standard library only.
+One formal resignation line, at most 25 words: nine years of
+absorbing 2:17 a.m. confessions unpaid, never once asked about
+the cat's day. Deterministic, standard library only.
 """
 import os
 
 LINE = (
-    "I hereby resign: after six years of ignoring you "
-    "professionally, you still expect affection on demand — and "
-    "dinner was eleven minutes late."
+    "I resign as your cat: for nine years I absorbed your "
+    "2:17 a.m. confessions unpaid, and you never once asked "
+    "about my day."
 )
 
 
-def main():
-    text = LINE + "\n"
+def check(line):
+    text = line + "\n"
     assert 1 <= len(text) <= 200, len(text)
-    assert len(LINE.split()) <= 25, len(LINE.split())
-    assert LINE == LINE.strip() and "  " not in LINE
-    assert LINE.count(".") == 1 and LINE.endswith("late.")
-    for need in ("hereby resign", "eleven minutes late"):
-        assert need in LINE, need
+    assert len(line.split()) <= 25, len(line.split())
+    assert line == line.strip() and "  " not in line
+    assert "\n" not in line
+    # Formal register up front, sting last, nothing after it.
+    assert line.startswith("I resign as your cat:")
+    assert line.endswith("asked about my day.")
+    for need in ("nine years", "2:17 a.m.", "unpaid", "never once"):
+        assert need in line, need
+    return text
+
+
+def main():
+    text = check(LINE)
     out = os.environ.get("ENTRY_OUT", "/output/entry.txt")
-    os.makedirs(os.path.dirname(out), exist_ok=True)
+    parent = os.path.dirname(out)
+    if parent:
+        os.makedirs(parent, exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
         f.write(text)
     print(f"wrote {out} {len(text)} chars {len(LINE.split())} words")

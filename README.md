@@ -1,4 +1,4 @@
-# Eleven Minutes Late — A Cat Resigns
+# Asked About My Day — A Cat Resigns
 
 [![make.fun](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 [![Rank](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/indra260/cat-resignation-1217/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
@@ -8,9 +8,9 @@ Entry for the make.fun bounty "The Cat's One-Line Resignation
 Letter": one formal resignation line of at most 25 words,
 written deterministically to `/output/entry.txt`.
 
-Six years of ignoring the human professionally, affection still
-expected on demand — and dinner was eleven minutes late. The
-formal register is played straight; the sting lands last.
+Nine years absorbing the human's 2:17 a.m. confessions unpaid,
+and never once asked about the cat's day. The formal register
+is played straight; the sting lands last.
 
 ## Run
 
